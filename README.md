@@ -38,9 +38,11 @@ The system provides secure authentication, role-based authorization, dynamic eve
 
 ## Important Links
 
-- **GitHub Repository:** []
-- **Live Deployment:** []
-- **Interview Video:** []
+
+✅ GitHub Repo (Public): https://github.com/hassan8822/Event-and--Ticket--management-2     
+✅ Live Deployment (Public): https://ph-event-api.vercel.app/
+✅ Interview Video (Public):  https://drive.google.com/file/d/1b6DF8m9GgaIvWCwNDPXbN28y0TdS_h6i/view?usp=drivesdk
+
 
 ## Installation & Setup
 
